@@ -1,0 +1,72 @@
+plugins {
+	id 'java'
+	id 'org.springframework.boot' version '4.0.4'
+	id 'io.spring.dependency-management' version '1.1.7'
+	id 'maven-publish'
+    id "com.github.davidmc24.gradle.plugin.avro" version "1.9.1"
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+description = 'Demo project for Spring Boot'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter'
+	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            from components.java
+            pom {
+                name = project.name
+                description = project.description
+                url = 'http://example.com/'
+            }
+        }
+    }
+    repositories {
+        maven {
+            name = 'localM2'
+            url = uri(System.getProperty('user.home') + '/.m2/repository')
+        }
+    }
+}
+
+tasks.register('publishToLocalM2') {
+    group = 'publishing'
+    description = 'Publishes the mavenJava publication to the local ~/.m2/repository'
+    dependsOn 'publishMavenJavaPublicationToLocalM2Repository'
+    doLast {
+        println "Created Jar: ${tasks.named('jar').get().archiveFileName.get()}"
+    }
+}
+
+tasks.named('generateMetadataFileForMavenJavaPublication') {
+    suppressedValidationErrors.add('dependencies-without-versions')
+}
+
+sourceSets {
+    main {
+        resources {
+            srcDirs = ['src/main/resources/avro']
+        }
+    }
+}
+
