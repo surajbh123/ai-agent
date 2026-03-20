@@ -1,0 +1,184 @@
+{
+  "isUserAdmin": false,
+  "userId": "user12345",
+  "orderId": "order67890",
+  "sessionId": "sessionABCDEF",
+  "timestamp": 1678886400000,
+  "channel": "web",
+  "currency": "USD",
+  "totalAmount": 1250.75,
+  "taxAmount": 100.05,
+  "discountAmount": 50.30,
+  "promotionCode": "WINTER2024",
+  "shippingMethod": "Express",
+  "shippingCost": 25.50,
+  "customerInfo": {
+    "customerId": "cust123",
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "johndoe@example.com",
+    "phone": "123-456-7890",
+    "billingAddress": {
+      "street": "123 Billing St",
+      "city": "Billtown",
+      "state": "CA",
+      "zipCode": "12345",
+      "country": "USA",
+      "addressType": "Billing"
+    },
+    "shippingAddress": {
+      "street": "456 Shipping Ave",
+      "city": "Shipton",
+      "state": "CA",
+      "zipCode": "67890",
+      "country": "USA",
+      "addressType": "Shipping"
+    },
+    "loyaltyTier": "Gold",
+    "loyaltyPoints": 5000,
+    "registrationDate": "2023-01-15T10:00:00Z",
+    "totalOrders": 25,
+    "totalSpent": 7500.00,
+    "lastLoginDate": "2024-03-14T18:30:00Z",
+    "isVerified": true,
+    "dateOfBirth": "1990-05-20",
+    "gender": "Male",
+    "communicationPreferences": ["email", "sms"]
+  },
+  "paymentDetails": {
+    "paymentMethod": "CreditCard",
+    "cardType": "Visa",
+    "cardNumberLastFour": "1234",
+    "cardExpiry": "12/26",
+    "transactionId": "txn_abcdef123456",
+    "paymentStatus": "Completed",
+    "paymentGateway": "Stripe",
+    "authorizedAmount": 1250.75,
+    "authorizationCode": "auth_ghijk654321",
+    "billingDescriptor": "YourStore Inc.",
+    "isRecurring": false,
+    "recurringPaymentId": null
+  },
+  "products": [
+    {
+      "productId": "prod1",
+      "productName": "Laptop Pro",
+      "sku": "LP123",
+      "gtin": "0123456789012",
+      "brand": "TechCorp",
+      "category": "Electronics",
+      "price": 999.99,
+      "quantity": 1,
+      "weight": 2.5,
+      "dimensions": {
+        "length": 35,
+        "width": 25,
+        "height": 2,
+        "unit": "cm"
+      },
+      "color": "Silver",
+      "size": "15-inch",
+      "material": "Aluminum",
+      "isPersonalizable": false,
+      "personalizationText": null,
+      "imageUrl": "http://example.com/laptop-pro.jpg",
+      "productUrl": "http://example.com/products/laptop-pro",
+      "attributes": {
+        "processor": "Intel i9",
+        "ram": "32GB"
+      },
+      "reviews": [
+        {
+          "reviewId": "rev1",
+          "author": "Jane Smith",
+          "rating": 5,
+          "title": "Excellent Laptop!",
+          "content": "Fast, lightweight, and powerful. Highly recommend.",
+          "date": "2024-02-20T14:00:00Z",
+          "isVerifiedPurchase": true
+        }
+      ],
+      "supplierInfo": {
+        "supplierId": "sup1",
+        "supplierName": "TechParts Ltd.",
+        "contactPerson": "Mr. Supplier",
+        "email": "supplier@techparts.com",
+        "phone": "987-654-3210"
+      },
+      "warehouseInfo": {
+        "warehouseId": "wh1",
+        "location": "West Coast WH",
+        "stock": 150
+      },
+      "tags": ["laptop", "pro", "tech"],
+      "countryOfOrigin": "China",
+      "warrantyInfo": "2 years limited warranty",
+      "returnPolicy": "30 days free return",
+      "taxRate": 0.08,
+      "isDigital": false,
+      "downloadUrl": null
+    }
+  ],
+  "inventory": {
+    "totalItems": 1,
+    "status": "InStock",
+    "items": [
+      {
+        "productId": "prod1",
+        "quantity": 1,
+        "location": "Aisle 5, Shelf 2",
+        "lastRestockedDate": "2024-03-10T09:00:00Z"
+      }
+    ]
+  },
+  "trackingInfo": {
+    "trackingNumber": "TN123456789",
+    "carrier": "FedEx",
+    "status": "InTransit",
+    "estimatedDeliveryDate": "2024-03-20",
+    "events": [
+      {
+        "timestamp": "2024-03-15T10:00:00Z",
+        "location": "Los Angeles, CA",
+        "status": "Shipped"
+      }
+    ]
+  },
+  "marketingInfo": {
+    "campaignId": "camp456",
+    "source": "google",
+    "medium": "cpc",
+    "term": "buy laptop",
+    "content": "ad_variant_1",
+    "referralCode": "REF789",
+    "isNewCustomer": false
+  },
+  "securityInfo": {
+    "ipAddress": "192.168.1.1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36",
+    "deviceId": "dev_xyz789",
+    "sessionHash": "hash_jklmnop123",
+    "isVpn": false,
+    "fraudScore": 10.5
+  },
+  "deviceInfo": {
+    "type": "Desktop",
+    "os": "Windows 10",
+    "browser": "Chrome",
+    "browserVersion": "98.0",
+    "screenResolution": "1920x1080"
+  },
+  "geolocation": {
+    "latitude": 34.0522,
+    "longitude": -118.2437,
+    "country": "USA",
+    "city": "Los Angeles",
+    "region": "CA"
+  },
+  "customFields": {
+    "additionalProperties": {
+      "giftWrap": true,
+      "giftMessage": "Happy Birthday!"
+    }
+  }
+}
