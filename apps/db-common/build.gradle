@@ -6,11 +6,14 @@ plugins {
 }
 
 group = 'com.example'
-version = '0.0.1-SNAPSHOT'
+version = '0.0.1-demo'
 
 java {
 	sourceCompatibility = '21'
 }
+
+// The name of the generated JAR file is db-common-0.0.1-SNAPSHOT.jar
+archivesBaseName = 'db-common'
 
 repositories {
 	mavenCentral()
@@ -19,6 +22,8 @@ repositories {
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
 }
 
 tasks.named('test') {
@@ -41,5 +46,14 @@ publishing {
     }
     repositories {
         mavenLocal()
+    }
+}
+
+tasks.named('publish').configure {
+    doLast {
+        println "Published artifact name:"
+        publishing.publications.mavenJava.artifacts.each { artifact ->
+            println artifact.file.name
+        }
     }
 }

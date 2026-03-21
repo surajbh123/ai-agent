@@ -5,6 +5,9 @@
   "fields": [
     { "name": "userId", "type": "string" },
     { "name": "username", "type": "string" },
+    { "name": "customerId", "type": "string" },
+    {"name": "firstName", "type": "string" },
+    { "name": "lastName", "type": "string" },
     { "name": "email", "type": "string" },
     { "name": "isUserAdmin", "type": "boolean" },
     { "name": "lastLogin", "type": "long", "logicalType": "timestamp-millis" },
@@ -41,15 +44,17 @@
       }
     },
     {
-      "name": "shippingAddress",
+      "name": "shippingAddress_Atrr01A",
       "type": {
         "type": "record",
         "name": "Address",
         "fields": [
-          { "name": "street", "type": "string" },
-          { "name": "city", "type": "string" },
-          { "name": "state", "type": "string" },
-          { "name": "zip", "type": "string" }
+          { "name": "street_Attr01A_a", "type": "string" },
+          { "name": "city_Attr01A_b", "type": "string" },
+          { "name": "state_Attr01A_c", "type": "string" },
+          { "name": "zip_Attr01A_d", "type": "string" },
+          { "name": "country_Attr01A_e", "type": "string" },
+          { "name": "addressType_Attr01A_f", "type": "string" }
         ]
       }
     },

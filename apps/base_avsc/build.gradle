@@ -7,7 +7,7 @@ plugins {
 }
 
 group = 'com.baseavsc.demo'
-version = '1.0.1'
+version = '1.0.1.2'
 description = 'Demo project for Spring Boot'
 
 java {
