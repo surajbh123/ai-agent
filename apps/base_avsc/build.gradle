@@ -7,7 +7,7 @@ plugins {
 }
 
 group = 'com.baseavsc.demo'
-version = '1.0.0'
+version = '1.0.1'
 description = 'Demo project for Spring Boot'
 
 java {
@@ -22,6 +22,7 @@ repositories {
 
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter'
+    implementation 'org.apache.avro:avro:1.11.3'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
@@ -64,9 +65,16 @@ tasks.named('generateMetadataFileForMavenJavaPublication') {
 
 sourceSets {
     main {
+        java {
+            srcDirs 'src/main/java', 'build/generated/sources/avro/java/main'
+        }
         resources {
-            srcDirs = ['src/main/resources/avro']
+            srcDirs = ['src/main/resources']
         }
     }
+}
+
+tasks.named("generateAvroJava") {
+    source("src/main/resources/avro")
 }
 
