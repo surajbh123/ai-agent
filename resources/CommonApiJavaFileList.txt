@@ -1,0 +1,4 @@
+apps\common-api\src\main\java\com\example\commonapi\model\Address.java
+apps\common-api\src\main\java\com\example\commonapi\model\CustomerInfo.java
+apps\common-api\src\main\java\com\example\commonapi\model\EcommercePayload.java
+apps\common-api\src\main\java\com\example\commonapi\model\GeoLocation.java

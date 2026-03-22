@@ -1,0 +1,40 @@
+Extract the DataType, fieldName, and AttributeIdentifier for every field in the provided <java_class> that is annotated with @Schema.
+
+Strict Extraction Rules:
+Output Format: Every line must strictly follow this exact format with single spaces around the pipes:
+DataType | fieldName | AttributeIdentifier
+
+DataType: Extract the exact Java field type (e.g., String, int). Ignore all modifiers (public, private) and annotations.
+
+fieldName: Extract the exact variable name as it appears in the class.
+
+AttributeIdentifier: Look inside the @Schema(description = "...") annotation. Extract ONLY the alphanumeric string matching the pattern Attribute[0-9]+ (e.g., Attribute02, Attribute15). Strip away all other text, spaces, or words like "Refer" or "from".
+
+Ignore Unannotated Fields (CRITICAL): If a field does NOT have a @Schema annotation immediately preceding it, you must skip it entirely. Do not output a line for it.
+Preserve Order: The output lines must appear in the exact top-to-bottom order as the annotated fields in the source code.
+
+Strict Output Constraints (CRITICAL):
+Output ONLY the raw text lines.
+DO NOT output markdown formatting blocks (e.g., no text or java).
+DO NOT include the class name, headers, or any conversational filler (e.g., "Here is the output:").
+DO NOT include any blank lines between the outputs.
+
+Example Input:
+<example_class>
+public class Address {
+@Schema(description = "Refer Attribute02 from Address01")
+public String street;
+public String internalRoutingCode;
+@Schema(description = "Refer City03 from Address01")
+public String city;
+public String addressType;
+}
+</example_class>
+
+Example Output:
+String | street | Attribute02
+String | city | City03
+
+Input:
+<java_class>
+
