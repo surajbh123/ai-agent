@@ -1,48 +1,103 @@
 {
   "type": "record",
-  "name": "Address01",
+  "name": "ECommerceEvent",
   "namespace": "com.example.avro",
-  "doc": "Address details",
+  "doc": "E-commerce event and information about the customer. Products, orders, and other details can be added as needed.",
   "fields": [
     {
-      "name": "Attribute02",
+      "name": "isAdmin01",
+      "type": "boolean",
+      "doc": "Flag for admin user"
+    },
+    {
+      "name": "userId17",
       "type": "string",
-      "doc": "Street name and number"
+      "doc": "The user ID"
+
     },
     {
-      "name": "Attribute03",
+      "name": "isCustomer02",
+      "type": "boolean",
+      "doc": "Flag for customer"
+    },
+    {
+      "name": "customerId03",
       "type": "string",
-      "doc": "City name"
+      "doc": "The customer ID"
     },
     {
-      "name": "Attribute04",
+      "name": "email04",
       "type": "string",
-      "doc": "State or province"
+      "doc": "The customer or user email address"
     },
     {
-      "name": "Attribute05",
+      "name": "firstName05",
       "type": "string",
-      "doc": "ZIP or postal code"
+      "doc": "The customer's first name"
     },
     {
-      "name": "Attribute06",
+      "name": "lastName06",
       "type": "string",
-      "doc": "Country name"
+      "doc": "The customer's last name"
+
     },
     {
-      "name": "Attribute07",
+      "name": "username07",
       "type": "string",
-      "doc": "HOME, OFFICE, BILLING, SHIPPING etc."
+      "doc": "The customer's username"
     },
     {
-      "name": "Attribute08",
-      "type": "double",
-      "doc": "Latitude coordinate for geolocation"
-    },
-    {
-      "name": "Attribute09",
-      "type": "double",
-      "doc": "Longitude coordinate for geolocation"
+      "name": "addresses08",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "Address17",
+          "doc": "Address details",
+          "fields": [
+            {
+              "name": "Attribute09",
+              "type": "string",
+              "doc": "Street name and number"
+            },
+            {
+              "name": "Attribute10",
+              "type": "string",
+              "doc": "City name"
+            },
+            {
+              "name": "Attribute11",
+              "type": "string",
+              "doc": "State or province"
+            },
+            {
+              "name": "Attribute12",
+              "type": "string",
+              "doc": "ZIP or postal code"
+            },
+            {
+              "name": "Attribute13",
+              "type": "string",
+              "doc": "Country name"
+            },
+            {
+              "name": "Attribute14",
+              "type": "string",
+              "doc": "HOME, OFFICE, BILLING, SHIPPING etc."
+            },
+            {
+              "name": "Attribute15",
+              "type": "double",
+              "doc": "Latitude coordinate for geolocation"
+            },
+            {
+              "name": "Attribute16",
+              "type": "double",
+              "doc": "Longitude coordinate for geolocation"
+            }
+          ]
+        }
+      }
     }
   ]
 }

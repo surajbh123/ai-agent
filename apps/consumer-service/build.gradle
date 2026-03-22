@@ -7,6 +7,10 @@ plugins {
 group = 'com.consumer'
 version = '0.0.1-SNAPSHOT'
 
+ext {
+	mapstructVersion = '1.6.3'
+}
+
 java {
 	toolchain {
 		languageVersion = JavaLanguageVersion.of(21)
@@ -19,8 +23,11 @@ repositories {
 }
 
 dependencies {
-	implementation 'com.baseavsc.demo:base-avro:1.0.1.2'
+	implementation 'com.baseavsc.demo:base-avro:1.1.1'
 	implementation 'com.example:db-common:0.0.1-demo'
+	implementation 'org.apache.avro:avro:1.11.4'
+	implementation "org.mapstruct:mapstruct:${mapstructVersion}"
+	annotationProcessor "org.mapstruct:mapstruct-processor:${mapstructVersion}"
 	implementation 'org.springframework.boot:spring-boot-starter'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
