@@ -1,0 +1,48 @@
+{
+  "type": "record",
+  "name": "Address01",
+  "namespace": "com.example.avro",
+  "doc": "Address details",
+  "fields": [
+    {
+      "name": "Attribute02",
+      "type": "string",
+      "doc": "Street name and number"
+    },
+    {
+      "name": "Attribute03",
+      "type": "string",
+      "doc": "City name"
+    },
+    {
+      "name": "Attribute04",
+      "type": "string",
+      "doc": "State or province"
+    },
+    {
+      "name": "Attribute05",
+      "type": "string",
+      "doc": "ZIP or postal code"
+    },
+    {
+      "name": "Attribute06",
+      "type": "string",
+      "doc": "Country name"
+    },
+    {
+      "name": "Attribute07",
+      "type": "string",
+      "doc": "HOME, OFFICE, BILLING, SHIPPING etc."
+    },
+    {
+      "name": "Attribute08",
+      "type": "double",
+      "doc": "Latitude coordinate for geolocation"
+    },
+    {
+      "name": "Attribute09",
+      "type": "double",
+      "doc": "Longitude coordinate for geolocation"
+    }
+  ]
+}
