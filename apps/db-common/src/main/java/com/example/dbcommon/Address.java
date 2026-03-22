@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 public class Address {
 
     private Long userId;
-    private Long id;
+    private Long addressId;
     private String street;
     private String city;
     private String state;

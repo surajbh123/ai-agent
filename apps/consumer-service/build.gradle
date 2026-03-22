@@ -11,6 +11,12 @@ ext {
 	mapstructVersion = '1.6.3'
 }
 
+configurations {
+	compileOnly {
+		extendsFrom annotationProcessor
+	}
+}
+
 java {
 	toolchain {
 		languageVersion = JavaLanguageVersion.of(21)
