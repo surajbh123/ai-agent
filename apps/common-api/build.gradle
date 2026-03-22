@@ -20,7 +20,7 @@ repositories {
 }
 
 dependencies {
-	implementation 'com.baseavsc.demo:base-avro:1.0.1'
+	implementation 'com.baseavsc.demo:base-avro:1.1.1'
 	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
 	implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.5.0'
 	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
