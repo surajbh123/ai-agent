@@ -1,7 +1,9 @@
 package com.db.workflow.service.Entity;
 
 import jakarta.persistence.*;
+import lombok.Data;
 
+@Data
 @Entity
 @Table(name = "USERS")
 public class User {
